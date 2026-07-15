@@ -1,0 +1,6 @@
+- The feature is implemented.
+- The code compiles without errors.
+- Acceptance criteria are met.
+- The feature has been tested successfully.
+- Documentation has been updated.
+- Changes have been committed to GitHub.
